@@ -1,0 +1,1 @@
+My Tech Hub Store is a modern monochrome e-commerce website built entirely with Bootstrap 5, delivering a clean, responsive, and professional tech shopping experience without any custom CSS. The project demonstrates how powerful Bootstrap utility classes and components can be in creating a sleek, mobile-first online store using only HTML and the Bootstrap CDN.
